@@ -153,6 +153,7 @@ enum SelfhstLight: string
     case Atuin = 'selfhst-atuin-light';
     case Audacity = 'selfhst-audacity-light';
     case Audible = 'selfhst-audible-light';
+    case Audicle = 'selfhst-audicle-light';
     case Audiobookrequest = 'selfhst-audiobookrequest-light';
     case Audiobookshelf = 'selfhst-audiobookshelf-light';
     case Audiodeck = 'selfhst-audiodeck-light';
@@ -248,6 +249,7 @@ enum SelfhstLight: string
     case Bunkerweb = 'selfhst-bunkerweb-light';
     case BuyMeACoffee = 'selfhst-buy-me-a-coffee-light';
     case Byparr = 'selfhst-byparr-light';
+    case BytesizedHosting = 'selfhst-bytesized-hosting-light';
     case Bytestash = 'selfhst-bytestash-light';
     case Cachet = 'selfhst-cachet-light';
     case Cachyos = 'selfhst-cachyos-light';
@@ -866,6 +868,7 @@ enum SelfhstLight: string
     case Hook0 = 'selfhst-hook0-light';
     case Hoppscotch = 'selfhst-hoppscotch-light';
     case Hortusfox = 'selfhst-hortusfox-light';
+    case Hostinger = 'selfhst-hostinger-light';
     case HpeAruba = 'selfhst-hpe-aruba-light';
     case Html5 = 'selfhst-html5-light';
     case Hubzilla = 'selfhst-hubzilla-light';
@@ -1141,6 +1144,7 @@ enum SelfhstLight: string
     case Mafl = 'selfhst-mafl-light';
     case Magicmirror2 = 'selfhst-magicmirror2-light';
     case MailArchiver = 'selfhst-mail-archiver-light';
+    case Mailcheap = 'selfhst-mailcheap-light';
     case Mailchimp = 'selfhst-mailchimp-light';
     case Mailcow = 'selfhst-mailcow-light';
     case Maildev = 'selfhst-maildev-light';
@@ -1307,6 +1311,7 @@ enum SelfhstLight: string
     case Mqtt = 'selfhst-mqtt-light';
     case Mqttx = 'selfhst-mqttx-light';
     case Msgvault = 'selfhst-msgvault-light';
+    case Mstream = 'selfhst-mstream-light';
     case MullvadVpn = 'selfhst-mullvad-vpn-light';
     case MultiScrobbler = 'selfhst-multi-scrobbler-light';
     case Mumble = 'selfhst-mumble-light';
@@ -1556,6 +1561,7 @@ enum SelfhstLight: string
     case OrcahStudio = 'selfhst-orcah-studio-light';
     case Origamivault = 'selfhst-origamivault-light';
     case Osticket = 'selfhst-osticket-light';
+    case OsvScanner = 'selfhst-osv-scanner-light';
     case Ots = 'selfhst-ots-light';
     case OurShoppingList = 'selfhst-our-shopping-list-light';
     case Ourschool = 'selfhst-ourschool-light';
@@ -1788,6 +1794,7 @@ enum SelfhstLight: string
     case Qdrant = 'selfhst-qdrant-light';
     case Qemu = 'selfhst-qemu-light';
     case Qnap = 'selfhst-qnap-light';
+    case Quackback = 'selfhst-quackback-light';
     case Questdb = 'selfhst-questdb-light';
     case Quetre = 'selfhst-quetre-light';
     case Qui = 'selfhst-qui-light';
@@ -1900,7 +1907,6 @@ enum SelfhstLight: string
     case Roblox = 'selfhst-roblox-light';
     case RocketChat = 'selfhst-rocket-chat-light';
     case RockyLinux = 'selfhst-rocky-linux-light';
-    case Romarr = 'selfhst-romarr-light';
     case Romm = 'selfhst-romm-light';
     case RommPs2 = 'selfhst-romm-ps2-light';
     case RommSnes = 'selfhst-romm-snes-light';
@@ -1925,6 +1931,7 @@ enum SelfhstLight: string
     case Rustpad = 'selfhst-rustpad-light';
     case Rwmarkable = 'selfhst-rwmarkable-light';
     case Rybbit = 'selfhst-rybbit-light';
+    case SableMatrix = 'selfhst-sable-matrix-light';
     case Sablier = 'selfhst-sablier-light';
     case Sabnzbd = 'selfhst-sabnzbd-light';
     case Safari = 'selfhst-safari-light';
@@ -2003,6 +2010,7 @@ enum SelfhstLight: string
     case Simplelogin = 'selfhst-simplelogin-light';
     case SimplexChat = 'selfhst-simplex-chat-light';
     case Sipeed = 'selfhst-sipeed-light';
+    case Sitewatcher = 'selfhst-sitewatcher-light';
     case Siyuan = 'selfhst-siyuan-light';
     case SkyliteUx = 'selfhst-skylite-ux-light';
     case Skyshowtime = 'selfhst-skyshowtime-light';
@@ -2279,6 +2287,7 @@ enum SelfhstLight: string
     case UniventionCorporateServer = 'selfhst-univention-corporate-server-light';
     case Unraid = 'selfhst-unraid-light';
     case Unregistry = 'selfhst-unregistry-light';
+    case Upbrr = 'selfhst-upbrr-light';
     case UploadAssistant = 'selfhst-upload-assistant-light';
     case Ups = 'selfhst-ups-light';
     case UptimeKuma = 'selfhst-uptime-kuma-light';
