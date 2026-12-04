@@ -5,6 +5,14 @@ and is maintained automatically by [release-please](https://github.com/googleapi
 Icon counts are de-duplicated across light/dark variants; see each release's pull
 requests for the full list of affected icons.
 
+## [0.4.2](https://github.com/RobertBoes/blade-selfhst-icons/compare/v0.4.1...v0.4.2) (2026-12-04)
+
+
+### Features
+
+* add 11, remove 1, update 2 icons ([#59](https://github.com/RobertBoes/blade-selfhst-icons/issues/59)) ([1a39aca](https://github.com/RobertBoes/blade-selfhst-icons/commit/1a39aca9df9668811cd95607c549674ec484a2bb))
+* add 38, update 6 icons ([#55](https://github.com/RobertBoes/blade-selfhst-icons/issues/55)) ([3795bc2](https://github.com/RobertBoes/blade-selfhst-icons/commit/3795bc21f4aa781a1d495e945e2f818de6431edd))
+
 ## [0.4.1](https://github.com/RobertBoes/blade-selfhst-icons/compare/v0.4.0...v0.4.1) (2026-11-20)
 
 
