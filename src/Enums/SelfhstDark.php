@@ -153,6 +153,7 @@ enum SelfhstDark: string
     case Atuin = 'selfhst-atuin-dark';
     case Audacity = 'selfhst-audacity-dark';
     case Audible = 'selfhst-audible-dark';
+    case Audicle = 'selfhst-audicle-dark';
     case Audiobookrequest = 'selfhst-audiobookrequest-dark';
     case Audiobookshelf = 'selfhst-audiobookshelf-dark';
     case Audiodeck = 'selfhst-audiodeck-dark';
@@ -248,6 +249,7 @@ enum SelfhstDark: string
     case Bunkerweb = 'selfhst-bunkerweb-dark';
     case BuyMeACoffee = 'selfhst-buy-me-a-coffee-dark';
     case Byparr = 'selfhst-byparr-dark';
+    case BytesizedHosting = 'selfhst-bytesized-hosting-dark';
     case Bytestash = 'selfhst-bytestash-dark';
     case Cachet = 'selfhst-cachet-dark';
     case Cachyos = 'selfhst-cachyos-dark';
@@ -866,6 +868,7 @@ enum SelfhstDark: string
     case Hook0 = 'selfhst-hook0-dark';
     case Hoppscotch = 'selfhst-hoppscotch-dark';
     case Hortusfox = 'selfhst-hortusfox-dark';
+    case Hostinger = 'selfhst-hostinger-dark';
     case HpeAruba = 'selfhst-hpe-aruba-dark';
     case Html5 = 'selfhst-html5-dark';
     case Hubzilla = 'selfhst-hubzilla-dark';
@@ -1140,6 +1143,7 @@ enum SelfhstDark: string
     case Mafl = 'selfhst-mafl-dark';
     case Magicmirror2 = 'selfhst-magicmirror2-dark';
     case MailArchiver = 'selfhst-mail-archiver-dark';
+    case Mailcheap = 'selfhst-mailcheap-dark';
     case Mailchimp = 'selfhst-mailchimp-dark';
     case Mailcow = 'selfhst-mailcow-dark';
     case Maildev = 'selfhst-maildev-dark';
@@ -1306,6 +1310,7 @@ enum SelfhstDark: string
     case Mqtt = 'selfhst-mqtt-dark';
     case Mqttx = 'selfhst-mqttx-dark';
     case Msgvault = 'selfhst-msgvault-dark';
+    case Mstream = 'selfhst-mstream-dark';
     case MullvadVpn = 'selfhst-mullvad-vpn-dark';
     case MultiScrobbler = 'selfhst-multi-scrobbler-dark';
     case Mumble = 'selfhst-mumble-dark';
@@ -1555,6 +1560,7 @@ enum SelfhstDark: string
     case OrcahStudio = 'selfhst-orcah-studio-dark';
     case Origamivault = 'selfhst-origamivault-dark';
     case Osticket = 'selfhst-osticket-dark';
+    case OsvScanner = 'selfhst-osv-scanner-dark';
     case Ots = 'selfhst-ots-dark';
     case OurShoppingList = 'selfhst-our-shopping-list-dark';
     case Ourschool = 'selfhst-ourschool-dark';
@@ -1786,6 +1792,7 @@ enum SelfhstDark: string
     case Qdrant = 'selfhst-qdrant-dark';
     case Qemu = 'selfhst-qemu-dark';
     case Qnap = 'selfhst-qnap-dark';
+    case Quackback = 'selfhst-quackback-dark';
     case Questdb = 'selfhst-questdb-dark';
     case Quetre = 'selfhst-quetre-dark';
     case Qui = 'selfhst-qui-dark';
@@ -1896,7 +1903,6 @@ enum SelfhstDark: string
     case Roblox = 'selfhst-roblox-dark';
     case RocketChat = 'selfhst-rocket-chat-dark';
     case RockyLinux = 'selfhst-rocky-linux-dark';
-    case Romarr = 'selfhst-romarr-dark';
     case Romm = 'selfhst-romm-dark';
     case RommPs2 = 'selfhst-romm-ps2-dark';
     case RommSnes = 'selfhst-romm-snes-dark';
@@ -1921,6 +1927,7 @@ enum SelfhstDark: string
     case Rustpad = 'selfhst-rustpad-dark';
     case Rwmarkable = 'selfhst-rwmarkable-dark';
     case Rybbit = 'selfhst-rybbit-dark';
+    case SableMatrix = 'selfhst-sable-matrix-dark';
     case Sablier = 'selfhst-sablier-dark';
     case Sabnzbd = 'selfhst-sabnzbd-dark';
     case Safari = 'selfhst-safari-dark';
@@ -1999,6 +2006,7 @@ enum SelfhstDark: string
     case Simplelogin = 'selfhst-simplelogin-dark';
     case SimplexChat = 'selfhst-simplex-chat-dark';
     case Sipeed = 'selfhst-sipeed-dark';
+    case Sitewatcher = 'selfhst-sitewatcher-dark';
     case Siyuan = 'selfhst-siyuan-dark';
     case SkyliteUx = 'selfhst-skylite-ux-dark';
     case Skyshowtime = 'selfhst-skyshowtime-dark';
@@ -2272,6 +2280,7 @@ enum SelfhstDark: string
     case UniventionCorporateServer = 'selfhst-univention-corporate-server-dark';
     case Unraid = 'selfhst-unraid-dark';
     case Unregistry = 'selfhst-unregistry-dark';
+    case Upbrr = 'selfhst-upbrr-dark';
     case UploadAssistant = 'selfhst-upload-assistant-dark';
     case Ups = 'selfhst-ups-dark';
     case UptimeKuma = 'selfhst-uptime-kuma-dark';

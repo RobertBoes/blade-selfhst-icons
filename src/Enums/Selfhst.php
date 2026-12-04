@@ -156,6 +156,7 @@ enum Selfhst: string
     case Atuin = 'selfhst-atuin';
     case Audacity = 'selfhst-audacity';
     case Audible = 'selfhst-audible';
+    case Audicle = 'selfhst-audicle';
     case Audiobookrequest = 'selfhst-audiobookrequest';
     case Audiobookshelf = 'selfhst-audiobookshelf';
     case Audiodeck = 'selfhst-audiodeck';
@@ -257,6 +258,7 @@ enum Selfhst: string
     case BuyMeACoffee = 'selfhst-buy-me-a-coffee';
     case Byparr = 'selfhst-byparr';
     case Bytechef = 'selfhst-bytechef';
+    case BytesizedHosting = 'selfhst-bytesized-hosting';
     case Bytestash = 'selfhst-bytestash';
     case Cachet = 'selfhst-cachet';
     case Cachyos = 'selfhst-cachyos';
@@ -908,6 +910,7 @@ enum Selfhst: string
     case Hook0 = 'selfhst-hook0';
     case Hoppscotch = 'selfhst-hoppscotch';
     case Hortusfox = 'selfhst-hortusfox';
+    case Hostinger = 'selfhst-hostinger';
     case HpeAruba = 'selfhst-hpe-aruba';
     case Html5 = 'selfhst-html5';
     case Hubzilla = 'selfhst-hubzilla';
@@ -1099,6 +1102,7 @@ enum Selfhst: string
     case Laudspeaker = 'selfhst-laudspeaker';
     case Ldap = 'selfhst-ldap';
     case Leafwiki = 'selfhst-leafwiki';
+    case LeagueVoiceRecorderBackend = 'selfhst-league-voice-recorder-backend';
     case Leantime = 'selfhst-leantime';
     case Lemmy = 'selfhst-lemmy';
     case LemonadeAi = 'selfhst-lemonade-ai';
@@ -1192,6 +1196,7 @@ enum Selfhst: string
     case Magicmirror2 = 'selfhst-magicmirror2';
     case MailArchiver = 'selfhst-mail-archiver';
     case MailInABox = 'selfhst-mail-in-a-box';
+    case Mailcheap = 'selfhst-mailcheap';
     case Mailchimp = 'selfhst-mailchimp';
     case Mailcow = 'selfhst-mailcow';
     case Maildev = 'selfhst-maildev';
@@ -1370,6 +1375,7 @@ enum Selfhst: string
     case Mqtt = 'selfhst-mqtt';
     case Mqttx = 'selfhst-mqttx';
     case Msgvault = 'selfhst-msgvault';
+    case Mstream = 'selfhst-mstream';
     case MullvadVpn = 'selfhst-mullvad-vpn';
     case MultiScrobbler = 'selfhst-multi-scrobbler';
     case Mumble = 'selfhst-mumble';
@@ -1623,6 +1629,7 @@ enum Selfhst: string
     case OrcahStudio = 'selfhst-orcah-studio';
     case Origamivault = 'selfhst-origamivault';
     case Osticket = 'selfhst-osticket';
+    case OsvScanner = 'selfhst-osv-scanner';
     case Ots = 'selfhst-ots';
     case OurShoppingList = 'selfhst-our-shopping-list';
     case Ourschool = 'selfhst-ourschool';
@@ -1864,6 +1871,7 @@ enum Selfhst: string
     case Qdrant = 'selfhst-qdrant';
     case Qemu = 'selfhst-qemu';
     case Qnap = 'selfhst-qnap';
+    case Quackback = 'selfhst-quackback';
     case Questdb = 'selfhst-questdb';
     case Quetre = 'selfhst-quetre';
     case Qui = 'selfhst-qui';
@@ -2005,6 +2013,7 @@ enum Selfhst: string
     case Rustpad = 'selfhst-rustpad';
     case Rwmarkable = 'selfhst-rwmarkable';
     case Rybbit = 'selfhst-rybbit';
+    case SableMatrix = 'selfhst-sable-matrix';
     case Sablier = 'selfhst-sablier';
     case Sabnzbd = 'selfhst-sabnzbd';
     case Safari = 'selfhst-safari';
@@ -2086,6 +2095,7 @@ enum Selfhst: string
     case Simplelogin = 'selfhst-simplelogin';
     case SimplexChat = 'selfhst-simplex-chat';
     case Sipeed = 'selfhst-sipeed';
+    case Sitewatcher = 'selfhst-sitewatcher';
     case Siyuan = 'selfhst-siyuan';
     case SkyliteUx = 'selfhst-skylite-ux';
     case Skysend = 'selfhst-skysend';
@@ -2375,6 +2385,7 @@ enum Selfhst: string
     case UniventionCorporateServer = 'selfhst-univention-corporate-server';
     case Unraid = 'selfhst-unraid';
     case Unregistry = 'selfhst-unregistry';
+    case Upbrr = 'selfhst-upbrr';
     case UploadAssistant = 'selfhst-upload-assistant';
     case Ups = 'selfhst-ups';
     case Upsnap = 'selfhst-upsnap';
