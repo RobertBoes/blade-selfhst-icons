@@ -146,6 +146,7 @@ enum SelfhstLight: string
     case AtT = 'selfhst-at-t-light';
     case Atera = 'selfhst-atera-light';
     case AtlasNetwork = 'selfhst-atlas-network-light';
+    case AtlasOurplace = 'selfhst-atlas-ourplace-light';
     case Atlasnode = 'selfhst-atlasnode-light';
     case AtomicCrm = 'selfhst-atomic-crm-light';
     case Atria = 'selfhst-atria-light';
@@ -212,6 +213,7 @@ enum SelfhstLight: string
     case Bind9 = 'selfhst-bind-9-light';
     case Bitbucket = 'selfhst-bitbucket-light';
     case Bitcoin = 'selfhst-bitcoin-light';
+    case Bitgauge = 'selfhst-bitgauge-light';
     case Bitify = 'selfhst-bitify-light';
     case Bitvoker = 'selfhst-bitvoker-light';
     case Bitwarden = 'selfhst-bitwarden-light';
@@ -457,6 +459,7 @@ enum SelfhstLight: string
     case Dockflare = 'selfhst-dockflare-light';
     case Dockform = 'selfhst-dockform-light';
     case Dockge = 'selfhst-dockge-light';
+    case Dockhand = 'selfhst-dockhand-light';
     case DockingStation = 'selfhst-docking-station-light';
     case Dockpeek = 'selfhst-dockpeek-light';
     case Dockprobe = 'selfhst-dockprobe-light';
@@ -571,6 +574,7 @@ enum SelfhstLight: string
     case Fandango = 'selfhst-fandango-light';
     case Fandom = 'selfhst-fandom-light';
     case Faridoon = 'selfhst-faridoon-light';
+    case FarnaControl = 'selfhst-farna-control-light';
     case FastenHealth = 'selfhst-fasten-health-light';
     case Fastgpt = 'selfhst-fastgpt-light';
     case Fastmail = 'selfhst-fastmail-light';
@@ -950,6 +954,16 @@ enum SelfhstLight: string
     case Jetbrains = 'selfhst-jetbrains-light';
     case Jetkvm = 'selfhst-jetkvm-light';
     case JfaGo = 'selfhst-jfa-go-light';
+    case JfrogAdvancedSecurity = 'selfhst-jfrog-advanced-security-light';
+    case JfrogAiSecurity = 'selfhst-jfrog-ai-security-light';
+    case JfrogApptrust = 'selfhst-jfrog-apptrust-light';
+    case JfrogArtifactory = 'selfhst-jfrog-artifactory-light';
+    case JfrogConnect = 'selfhst-jfrog-connect-light';
+    case JfrogCuration = 'selfhst-jfrog-curation-light';
+    case JfrogDistribution = 'selfhst-jfrog-distribution-light';
+    case JfrogMl = 'selfhst-jfrog-ml-light';
+    case JfrogRuntime = 'selfhst-jfrog-runtime-light';
+    case JfrogXray = 'selfhst-jfrog-xray-light';
     case Jinear = 'selfhst-jinear-light';
     case Jira = 'selfhst-jira-light';
     case JitsiMeet = 'selfhst-jitsi-meet-light';
@@ -995,6 +1009,7 @@ enum SelfhstLight: string
     case Kibana = 'selfhst-kibana-light';
     case Kickstarter = 'selfhst-kickstarter-light';
     case Kimai = 'selfhst-kimai-light';
+    case KioskSatellite = 'selfhst-kiosk-satellite-light';
     case Kiroshi = 'selfhst-kiroshi-light';
     case Kitchenowl = 'selfhst-kitchenowl-light';
     case KiteKubernetes = 'selfhst-kite-kubernetes-light';
@@ -1002,6 +1017,7 @@ enum SelfhstLight: string
     case Kiwix = 'selfhst-kiwix-light';
     case KjellCompany = 'selfhst-kjell-company-light';
     case Klipper = 'selfhst-klipper-light';
+    case Klique = 'selfhst-klique-light';
     case KoFi = 'selfhst-ko-fi-light';
     case Kodi = 'selfhst-kodi-light';
     case Koel = 'selfhst-koel-light';
@@ -1143,6 +1159,7 @@ enum SelfhstLight: string
     case Macrumors = 'selfhst-macrumors-light';
     case Mafl = 'selfhst-mafl-light';
     case Magicmirror2 = 'selfhst-magicmirror2-light';
+    case Maglane = 'selfhst-maglane-light';
     case MailArchiver = 'selfhst-mail-archiver-light';
     case Mailcheap = 'selfhst-mailcheap-light';
     case Mailchimp = 'selfhst-mailchimp-light';
@@ -1293,6 +1310,7 @@ enum SelfhstLight: string
     case Mobilizon = 'selfhst-mobilizon-light';
     case Mockos = 'selfhst-mockos-light';
     case Modrinth = 'selfhst-modrinth-light';
+    case Molcajete = 'selfhst-molcajete-light';
     case Monero = 'selfhst-monero-light';
     case Monetr = 'selfhst-monetr-light';
     case Mongodb = 'selfhst-mongodb-light';
@@ -1471,6 +1489,7 @@ enum SelfhstLight: string
     case Ocular = 'selfhst-ocular-light';
     case Odoo = 'selfhst-odoo-light';
     case Odysee = 'selfhst-odysee-light';
+    case OhMyCpa = 'selfhst-oh-my-cpa-light';
     case Oikos = 'selfhst-oikos-light';
     case Okd = 'selfhst-okd-light';
     case OldNavy = 'selfhst-old-navy-light';
@@ -1920,6 +1939,7 @@ enum SelfhstLight: string
     case Rsshub = 'selfhst-rsshub-light';
     case Rssrise = 'selfhst-rssrise-light';
     case Rudder = 'selfhst-rudder-light';
+    case RunAi = 'selfhst-run-ai-light';
     case Rundeck = 'selfhst-rundeck-light';
     case Runson = 'selfhst-runson-light';
     case Runtipi = 'selfhst-runtipi-light';
@@ -2004,6 +2024,7 @@ enum SelfhstLight: string
     case Signal = 'selfhst-signal-light';
     case SignaturePdf = 'selfhst-signature-pdf-light';
     case Signoz = 'selfhst-signoz-light';
+    case Silentsuite = 'selfhst-silentsuite-light';
     case Silex = 'selfhst-silex-light';
     case SiloMediaServer = 'selfhst-silo-media-server-light';
     case Simpledms = 'selfhst-simpledms-light';
@@ -2235,6 +2256,7 @@ enum SelfhstLight: string
     case Trello = 'selfhst-trello-light';
     case TriliumDeprecated = 'selfhst-trilium-deprecated-light';
     case TriliumNotes = 'selfhst-trilium-notes-light';
+    case Trivy = 'selfhst-trivy-light';
     case Trmnl = 'selfhst-trmnl-light';
     case Troddit = 'selfhst-troddit-light';
     case Truecommand = 'selfhst-truecommand-light';
@@ -2445,6 +2467,7 @@ enum SelfhstLight: string
     case Yamtrack = 'selfhst-yamtrack-light';
     case Yandex = 'selfhst-yandex-light';
     case Yarr = 'selfhst-yarr-light';
+    case Yata = 'selfhst-yata-light';
     case Yeetfile = 'selfhst-yeetfile-light';
     case Yelp = 'selfhst-yelp-light';
     case Ynab = 'selfhst-ynab-light';
