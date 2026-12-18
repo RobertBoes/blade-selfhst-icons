@@ -146,6 +146,7 @@ enum SelfhstDark: string
     case AtT = 'selfhst-at-t-dark';
     case Atera = 'selfhst-atera-dark';
     case AtlasNetwork = 'selfhst-atlas-network-dark';
+    case AtlasOurplace = 'selfhst-atlas-ourplace-dark';
     case Atlasnode = 'selfhst-atlasnode-dark';
     case AtomicCrm = 'selfhst-atomic-crm-dark';
     case Atria = 'selfhst-atria-dark';
@@ -212,6 +213,7 @@ enum SelfhstDark: string
     case Bind9 = 'selfhst-bind-9-dark';
     case Bitbucket = 'selfhst-bitbucket-dark';
     case Bitcoin = 'selfhst-bitcoin-dark';
+    case Bitgauge = 'selfhst-bitgauge-dark';
     case Bitify = 'selfhst-bitify-dark';
     case Bitvoker = 'selfhst-bitvoker-dark';
     case Bitwarden = 'selfhst-bitwarden-dark';
@@ -457,6 +459,7 @@ enum SelfhstDark: string
     case Dockflare = 'selfhst-dockflare-dark';
     case Dockform = 'selfhst-dockform-dark';
     case Dockge = 'selfhst-dockge-dark';
+    case Dockhand = 'selfhst-dockhand-dark';
     case DockingStation = 'selfhst-docking-station-dark';
     case Dockpeek = 'selfhst-dockpeek-dark';
     case Dockprobe = 'selfhst-dockprobe-dark';
@@ -571,6 +574,7 @@ enum SelfhstDark: string
     case Fandango = 'selfhst-fandango-dark';
     case Fandom = 'selfhst-fandom-dark';
     case Faridoon = 'selfhst-faridoon-dark';
+    case FarnaControl = 'selfhst-farna-control-dark';
     case FastenHealth = 'selfhst-fasten-health-dark';
     case Fastgpt = 'selfhst-fastgpt-dark';
     case Fastmail = 'selfhst-fastmail-dark';
@@ -950,6 +954,16 @@ enum SelfhstDark: string
     case Jetbrains = 'selfhst-jetbrains-dark';
     case Jetkvm = 'selfhst-jetkvm-dark';
     case JfaGo = 'selfhst-jfa-go-dark';
+    case JfrogAdvancedSecurity = 'selfhst-jfrog-advanced-security-dark';
+    case JfrogAiSecurity = 'selfhst-jfrog-ai-security-dark';
+    case JfrogApptrust = 'selfhst-jfrog-apptrust-dark';
+    case JfrogArtifactory = 'selfhst-jfrog-artifactory-dark';
+    case JfrogConnect = 'selfhst-jfrog-connect-dark';
+    case JfrogCuration = 'selfhst-jfrog-curation-dark';
+    case JfrogDistribution = 'selfhst-jfrog-distribution-dark';
+    case JfrogMl = 'selfhst-jfrog-ml-dark';
+    case JfrogRuntime = 'selfhst-jfrog-runtime-dark';
+    case JfrogXray = 'selfhst-jfrog-xray-dark';
     case Jinear = 'selfhst-jinear-dark';
     case Jira = 'selfhst-jira-dark';
     case JitsiMeet = 'selfhst-jitsi-meet-dark';
@@ -995,6 +1009,7 @@ enum SelfhstDark: string
     case Kibana = 'selfhst-kibana-dark';
     case Kickstarter = 'selfhst-kickstarter-dark';
     case Kimai = 'selfhst-kimai-dark';
+    case KioskSatellite = 'selfhst-kiosk-satellite-dark';
     case Kiroshi = 'selfhst-kiroshi-dark';
     case Kitchenowl = 'selfhst-kitchenowl-dark';
     case KiteKubernetes = 'selfhst-kite-kubernetes-dark';
@@ -1002,6 +1017,7 @@ enum SelfhstDark: string
     case Kiwix = 'selfhst-kiwix-dark';
     case KjellCompany = 'selfhst-kjell-company-dark';
     case Klipper = 'selfhst-klipper-dark';
+    case Klique = 'selfhst-klique-dark';
     case KoFi = 'selfhst-ko-fi-dark';
     case Kodi = 'selfhst-kodi-dark';
     case Koel = 'selfhst-koel-dark';
@@ -1142,6 +1158,7 @@ enum SelfhstDark: string
     case Macrumors = 'selfhst-macrumors-dark';
     case Mafl = 'selfhst-mafl-dark';
     case Magicmirror2 = 'selfhst-magicmirror2-dark';
+    case Maglane = 'selfhst-maglane-dark';
     case MailArchiver = 'selfhst-mail-archiver-dark';
     case Mailcheap = 'selfhst-mailcheap-dark';
     case Mailchimp = 'selfhst-mailchimp-dark';
@@ -1292,6 +1309,7 @@ enum SelfhstDark: string
     case Mobilizon = 'selfhst-mobilizon-dark';
     case Mockos = 'selfhst-mockos-dark';
     case Modrinth = 'selfhst-modrinth-dark';
+    case Molcajete = 'selfhst-molcajete-dark';
     case Monero = 'selfhst-monero-dark';
     case Monetr = 'selfhst-monetr-dark';
     case Mongodb = 'selfhst-mongodb-dark';
@@ -1470,6 +1488,7 @@ enum SelfhstDark: string
     case Ocular = 'selfhst-ocular-dark';
     case Odoo = 'selfhst-odoo-dark';
     case Odysee = 'selfhst-odysee-dark';
+    case OhMyCpa = 'selfhst-oh-my-cpa-dark';
     case Oikos = 'selfhst-oikos-dark';
     case Okd = 'selfhst-okd-dark';
     case OldNavy = 'selfhst-old-navy-dark';
@@ -1916,6 +1935,7 @@ enum SelfhstDark: string
     case Rsshub = 'selfhst-rsshub-dark';
     case Rssrise = 'selfhst-rssrise-dark';
     case Rudder = 'selfhst-rudder-dark';
+    case RunAi = 'selfhst-run-ai-dark';
     case Rundeck = 'selfhst-rundeck-dark';
     case Runson = 'selfhst-runson-dark';
     case Runtipi = 'selfhst-runtipi-dark';
@@ -2000,6 +2020,7 @@ enum SelfhstDark: string
     case Signal = 'selfhst-signal-dark';
     case SignaturePdf = 'selfhst-signature-pdf-dark';
     case Signoz = 'selfhst-signoz-dark';
+    case Silentsuite = 'selfhst-silentsuite-dark';
     case Silex = 'selfhst-silex-dark';
     case SiloMediaServer = 'selfhst-silo-media-server-dark';
     case Simpledms = 'selfhst-simpledms-dark';
@@ -2228,6 +2249,7 @@ enum SelfhstDark: string
     case Trello = 'selfhst-trello-dark';
     case TriliumDeprecated = 'selfhst-trilium-deprecated-dark';
     case TriliumNotes = 'selfhst-trilium-notes-dark';
+    case Trivy = 'selfhst-trivy-dark';
     case Trmnl = 'selfhst-trmnl-dark';
     case Troddit = 'selfhst-troddit-dark';
     case Truecommand = 'selfhst-truecommand-dark';
@@ -2438,6 +2460,7 @@ enum SelfhstDark: string
     case Yamtrack = 'selfhst-yamtrack-dark';
     case Yandex = 'selfhst-yandex-dark';
     case Yarr = 'selfhst-yarr-dark';
+    case Yata = 'selfhst-yata-dark';
     case Yeetfile = 'selfhst-yeetfile-dark';
     case Yelp = 'selfhst-yelp-dark';
     case Ynab = 'selfhst-ynab-dark';
