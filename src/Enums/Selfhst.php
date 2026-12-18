@@ -151,6 +151,7 @@ enum Selfhst: string
     case AtlasNetwork = 'selfhst-atlas-network';
     case AtlasOurplace = 'selfhst-atlas-ourplace';
     case Atlasnode = 'selfhst-atlasnode';
+    case AtlassianStatuspage = 'selfhst-atlassian-statuspage';
     case AtomicCrm = 'selfhst-atomic-crm';
     case Atria = 'selfhst-atria';
     case AtticAssets = 'selfhst-attic-assets';
@@ -325,6 +326,7 @@ enum Selfhst: string
     case CiliumTetragon = 'selfhst-cilium-tetragon';
     case Ciphermail = 'selfhst-ciphermail';
     case Citibank = 'selfhst-citibank';
+    case Citrix = 'selfhst-citrix';
     case Clamav = 'selfhst-clamav';
     case Claude = 'selfhst-claude';
     case CleanSlate = 'selfhst-clean-slate';
@@ -418,6 +420,7 @@ enum Selfhst: string
     case Cryptpad = 'selfhst-cryptpad';
     case Css3 = 'selfhst-css3';
     case Ctfreak = 'selfhst-ctfreak';
+    case Cubepath = 'selfhst-cubepath';
     case CupUpdates = 'selfhst-cup-updates';
     case Cups = 'selfhst-cups';
     case CuratorBookmarks = 'selfhst-curator-bookmarks';
@@ -557,6 +560,7 @@ enum Selfhst: string
     case Edubuntu = 'selfhst-edubuntu';
     case Eenvo = 'selfhst-eenvo';
     case Eigenfocus = 'selfhst-eigenfocus';
+    case Einvault = 'selfhst-einvault';
     case Ejabberd = 'selfhst-ejabberd';
     case Elastic = 'selfhst-elastic';
     case Elasticsearch = 'selfhst-elasticsearch';
@@ -572,6 +576,7 @@ enum Selfhst: string
     case Emulatorjs = 'selfhst-emulatorjs';
     case Enclosed = 'selfhst-enclosed';
     case Endless = 'selfhst-endless';
+    case EndoflifeDate = 'selfhst-endoflife-date';
     case Endurain = 'selfhst-endurain';
     case Enphase = 'selfhst-enphase';
     case EnteAuth = 'selfhst-ente-auth';
@@ -770,6 +775,7 @@ enum Selfhst: string
     case Glitchtip = 'selfhst-glitchtip';
     case GlobalThreatMap = 'selfhst-global-threat-map';
     case Globaleaks = 'selfhst-globaleaks';
+    case Globus = 'selfhst-globus';
     case Glowstone = 'selfhst-glowstone';
     case Glpi = 'selfhst-glpi';
     case Gluetun = 'selfhst-gluetun';
@@ -839,6 +845,7 @@ enum Selfhst: string
     case Gryffi = 'selfhst-gryffi';
     case Gryt = 'selfhst-gryt';
     case GuardianPlex = 'selfhst-guardian-plex';
+    case Gunkly = 'selfhst-gunkly';
     case HabitatSocial = 'selfhst-habitat-social';
     case Habitica = 'selfhst-habitica';
     case HackerNews = 'selfhst-hacker-news';
@@ -984,6 +991,7 @@ enum Selfhst: string
     case ItsmNg = 'selfhst-itsm-ng';
     case Iventoy = 'selfhst-iventoy';
     case Jackett = 'selfhst-jackett';
+    case Jamf = 'selfhst-jamf';
     case Java = 'selfhst-java';
     case Javascript = 'selfhst-javascript';
     case Jeedom = 'selfhst-jeedom';
@@ -1045,6 +1053,7 @@ enum Selfhst: string
     case Keila = 'selfhst-keila';
     case Kener = 'selfhst-kener';
     case KeptInventory = 'selfhst-kept-inventory';
+    case Keptbox = 'selfhst-keptbox';
     case Kestra = 'selfhst-kestra';
     case Keycloak = 'selfhst-keycloak';
     case Keyhelp = 'selfhst-keyhelp';
@@ -1063,6 +1072,10 @@ enum Selfhst: string
     case KjellCompany = 'selfhst-kjell-company';
     case Klipper = 'selfhst-klipper';
     case Klique = 'selfhst-klique';
+    case KloudkitLookingGlass = 'selfhst-kloudkit-looking-glass';
+    case KloudkitPortico = 'selfhst-kloudkit-portico';
+    case KloudkitTestshed = 'selfhst-kloudkit-testshed';
+    case KloudkitWorkspace = 'selfhst-kloudkit-workspace';
     case KoFi = 'selfhst-ko-fi';
     case Kodi = 'selfhst-kodi';
     case Koel = 'selfhst-koel';
@@ -1074,6 +1087,7 @@ enum Selfhst: string
     case Komodo = 'selfhst-komodo';
     case KomodoCd = 'selfhst-komodo-cd';
     case Komplett = 'selfhst-komplett';
+    case Komprise = 'selfhst-komprise';
     case Kontoj = 'selfhst-kontoj';
     case Kopia = 'selfhst-kopia';
     case Koshelf = 'selfhst-koshelf';
@@ -1101,6 +1115,7 @@ enum Selfhst: string
     case Kubuntu = 'selfhst-kubuntu';
     case Kumiho = 'selfhst-kumiho';
     case Kuvasz = 'selfhst-kuvasz';
+    case Kwant = 'selfhst-kwant';
     case KwsxRadio = 'selfhst-kwsx-radio';
     case Kyoo = 'selfhst-kyoo';
     case LabDash = 'selfhst-lab-dash';
@@ -1423,6 +1438,8 @@ enum Selfhst: string
     case Nasa = 'selfhst-nasa';
     case NasaWorm = 'selfhst-nasa-worm';
     case Nasdaq = 'selfhst-nasdaq';
+    case Nasdash = 'selfhst-nasdash';
+    case Navex = 'selfhst-navex';
     case Navidrome = 'selfhst-navidrome';
     case NavyFederalCreditUnion = 'selfhst-navy-federal-credit-union';
     case Neko = 'selfhst-neko';
@@ -1550,10 +1567,12 @@ enum Selfhst: string
     case Obsidian = 'selfhst-obsidian';
     case Obtainium = 'selfhst-obtainium';
     case Octelium = 'selfhst-octelium';
+    case OctoFiesta = 'selfhst-octo-fiesta';
     case Octobot = 'selfhst-octobot';
     case Octoprint = 'selfhst-octoprint';
     case OctopusDeploy = 'selfhst-octopus-deploy';
     case Ocular = 'selfhst-ocular';
+    case Ododash = 'selfhst-ododash';
     case Odoo = 'selfhst-odoo';
     case Odysee = 'selfhst-odysee';
     case OhMyCpa = 'selfhst-oh-my-cpa';
@@ -1580,6 +1599,7 @@ enum Selfhst: string
     case Onyka = 'selfhst-onyka';
     case Onyx = 'selfhst-onyx';
     case OpenDronelog = 'selfhst-open-dronelog';
+    case OpenOndemand = 'selfhst-open-ondemand';
     case OpenSourceInitiative = 'selfhst-open-source-initiative';
     case OpenWebui = 'selfhst-open-webui';
     case Openadserver = 'selfhst-openadserver';
@@ -1606,6 +1626,7 @@ enum Selfhst: string
     case Openleaf = 'selfhst-openleaf';
     case Openlist = 'selfhst-openlist';
     case Openmediavault = 'selfhst-openmediavault';
+    case Opennutrition = 'selfhst-opennutrition';
     case Openobserve = 'selfhst-openobserve';
     case Openpanel = 'selfhst-openpanel';
     case OpenprintingCups = 'selfhst-openprinting-cups';
@@ -1648,6 +1669,7 @@ enum Selfhst: string
     case OrcaSlicer = 'selfhst-orca-slicer';
     case OrcahStudio = 'selfhst-orcah-studio';
     case Origamivault = 'selfhst-origamivault';
+    case OscovaAgents = 'selfhst-oscova-agents';
     case Osticket = 'selfhst-osticket';
     case OsvScanner = 'selfhst-osv-scanner';
     case Ots = 'selfhst-ots';
@@ -1691,6 +1713,7 @@ enum Selfhst: string
     case Passbolt = 'selfhst-passbolt';
     case Passonce = 'selfhst-passonce';
     case PasswordPusher = 'selfhst-password-pusher';
+    case PassworkBridge = 'selfhst-passwork-bridge';
     case Pastefy = 'selfhst-pastefy';
     case Patchmon = 'selfhst-patchmon';
     case Patreon = 'selfhst-patreon';
@@ -1827,6 +1850,7 @@ enum Selfhst: string
     case Powerschool = 'selfhst-powerschool';
     case PowershellUniversal = 'selfhst-powershell-universal';
     case Poznote = 'selfhst-poznote';
+    case Pqcheck = 'selfhst-pqcheck';
     case Prestashop = 'selfhst-prestashop';
     case Pricebuddy = 'selfhst-pricebuddy';
     case Priceghost = 'selfhst-priceghost';
@@ -2043,6 +2067,7 @@ enum Selfhst: string
     case Salesforce = 'selfhst-salesforce';
     case Salt = 'selfhst-salt';
     case Saltcorn = 'selfhst-saltcorn';
+    case Sanctuarycue = 'selfhst-sanctuarycue';
     case Sando = 'selfhst-sando';
     case Sandstorm = 'selfhst-sandstorm';
     case Sandwitches = 'selfhst-sandwitches';
@@ -2055,6 +2080,7 @@ enum Selfhst: string
     case Scraparr = 'selfhst-scraparr';
     case ScratchMap = 'selfhst-scratch-map';
     case Screenlite = 'selfhst-screenlite';
+    case Screenmeet = 'selfhst-screenmeet';
     case Scrob = 'selfhst-scrob';
     case Scrobblex = 'selfhst-scrobblex';
     case Scrutiny = 'selfhst-scrutiny';
@@ -2261,6 +2287,8 @@ enum Selfhst: string
     case Tailscale = 'selfhst-tailscale';
     case TandoorRecipes = 'selfhst-tandoor-recipes';
     case TangerineUi = 'selfhst-tangerine-ui';
+    case Tanium = 'selfhst-tanium';
+    case TaniumAtlas = 'selfhst-tanium-atlas';
     case Target = 'selfhst-target';
     case Taskade = 'selfhst-taskade';
     case Tasktrove = 'selfhst-tasktrove';
@@ -2299,6 +2327,7 @@ enum Selfhst: string
     case Thrifty = 'selfhst-thrifty';
     case Thunderbird = 'selfhst-thunderbird';
     case Tianji = 'selfhst-tianji';
+    case Tibber = 'selfhst-tibber';
     case TiccDash = 'selfhst-ticc-dash';
     case Ticktick = 'selfhst-ticktick';
     case Ticky = 'selfhst-ticky';
@@ -2307,6 +2336,7 @@ enum Selfhst: string
     case Tiddlywiki = 'selfhst-tiddlywiki';
     case Tidyquest = 'selfhst-tidyquest';
     case TiesLinkSharing = 'selfhst-ties-link-sharing';
+    case TigerData = 'selfhst-tiger-data';
     case Tigera = 'selfhst-tigera';
     case Tiktok = 'selfhst-tiktok';
     case Tillywork = 'selfhst-tillywork';
@@ -2321,6 +2351,7 @@ enum Selfhst: string
     case Tldraw = 'selfhst-tldraw';
     case Tmdb = 'selfhst-tmdb';
     case Todoist = 'selfhst-todoist';
+    case Tofa = 'selfhst-tofa';
     case Tolgee = 'selfhst-tolgee';
     case Toodoom = 'selfhst-toodoom';
     case Tooljet = 'selfhst-tooljet';
@@ -2357,6 +2388,7 @@ enum Selfhst: string
     case Trivy = 'selfhst-trivy';
     case Trmnl = 'selfhst-trmnl';
     case Troddit = 'selfhst-troddit';
+    case Tronbyt = 'selfhst-tronbyt';
     case Truecommand = 'selfhst-truecommand';
     case Trueconf = 'selfhst-trueconf';
     case TruenasCore = 'selfhst-truenas-core';
@@ -2369,8 +2401,10 @@ enum Selfhst: string
     case Tududi = 'selfhst-tududi';
     case Tugtainer = 'selfhst-tugtainer';
     case Tumblr = 'selfhst-tumblr';
+    case Turborepo = 'selfhst-turborepo';
     case TuringSmartScreen = 'selfhst-turing-smart-screen';
     case TurnkeyLinux = 'selfhst-turnkey-linux';
+    case TvTender = 'selfhst-tv-tender';
     case Tv2Play = 'selfhst-tv2-play';
     case Tvdb = 'selfhst-tvdb';
     case Tvheadend = 'selfhst-tvheadend';
@@ -2431,6 +2465,7 @@ enum Selfhst: string
     case Valkey = 'selfhst-valkey';
     case Vanguard = 'selfhst-vanguard';
     case VanillaCookbook = 'selfhst-vanilla-cookbook';
+    case Vast = 'selfhst-vast';
     case Vaultls = 'selfhst-vaultls';
     case Vaultwarden = 'selfhst-vaultwarden';
     case Vector = 'selfhst-vector';
