@@ -6,6 +6,7 @@ namespace BladeUI\SelfhstIcons\Enums;
 
 enum Selfhst: string
 {
+    case _1337x = 'selfhst-1337x';
     case _1panel = 'selfhst-1panel';
     case _1password = 'selfhst-1password';
     case _2fauth = 'selfhst-2fauth';
@@ -57,6 +58,7 @@ enum Selfhst: string
     case AlaskaAirlines = 'selfhst-alaska-airlines';
     case AlbyHub = 'selfhst-alby-hub';
     case Alexandrie = 'selfhst-alexandrie';
+    case Algosec = 'selfhst-algosec';
     case Aliasvault = 'selfhst-aliasvault';
     case Alibaba = 'selfhst-alibaba';
     case Aliexpress = 'selfhst-aliexpress';
@@ -229,6 +231,7 @@ enum Selfhst: string
     case Blinko = 'selfhst-blinko';
     case Blocky = 'selfhst-blocky';
     case Bludit = 'selfhst-bludit';
+    case BluecatNetworks = 'selfhst-bluecat-networks';
     case Bluesky = 'selfhst-bluesky';
     case Bluetooth = 'selfhst-bluetooth';
     case BoltDiy = 'selfhst-bolt-diy';
@@ -482,6 +485,7 @@ enum Selfhst: string
     case DiunDash = 'selfhst-diun-dash';
     case Diyhue = 'selfhst-diyhue';
     case DjiLogbook = 'selfhst-dji-logbook';
+    case Dnsmasq = 'selfhst-dnsmasq';
     case Docassemble = 'selfhst-docassemble';
     case Docker = 'selfhst-docker';
     case Docker2017 = 'selfhst-docker-2017';
@@ -1219,6 +1223,7 @@ enum Selfhst: string
     case Lunalytics = 'selfhst-lunalytics';
     case Lunar = 'selfhst-lunar';
     case Lunasea = 'selfhst-lunasea';
+    case Lychee = 'selfhst-lychee';
     case Lyft = 'selfhst-lyft';
     case LyrionMusicServer = 'selfhst-lyrion-music-server';
     case MTBank = 'selfhst-m-t-bank';
@@ -1420,6 +1425,7 @@ enum Selfhst: string
     case MusicbrainzPicard = 'selfhst-musicbrainz-picard';
     case Musivault = 'selfhst-musivault';
     case Mxroute = 'selfhst-mxroute';
+    case Myanonamouse = 'selfhst-myanonamouse';
     case Mydrive = 'selfhst-mydrive';
     case Myheats = 'selfhst-myheats';
     case Myip = 'selfhst-myip';
@@ -1491,6 +1497,7 @@ enum Selfhst: string
     case Nextexplorer = 'selfhst-nextexplorer';
     case Nextpvr = 'selfhst-nextpvr';
     case Nezha = 'selfhst-nezha';
+    case Nference = 'selfhst-nference';
     case Nforwardauth = 'selfhst-nforwardauth';
     case Nginx = 'selfhst-nginx';
     case NginxProxyManager = 'selfhst-nginx-proxy-manager';

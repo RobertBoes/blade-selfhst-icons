@@ -6,6 +6,7 @@ namespace BladeUI\SelfhstIcons\Enums;
 
 enum SelfhstLight: string
 {
+    case _1337x = 'selfhst-1337x-light';
     case _1panel = 'selfhst-1panel-light';
     case _1password = 'selfhst-1password-light';
     case _2fauth = 'selfhst-2fauth-light';
@@ -56,6 +57,7 @@ enum SelfhstLight: string
     case AlaskaAirlines = 'selfhst-alaska-airlines-light';
     case AlbyHub = 'selfhst-alby-hub-light';
     case Alexandrie = 'selfhst-alexandrie-light';
+    case Algosec = 'selfhst-algosec-light';
     case Aliasvault = 'selfhst-aliasvault-light';
     case Alibaba = 'selfhst-alibaba-light';
     case Aliexpress = 'selfhst-aliexpress-light';
@@ -223,6 +225,7 @@ enum SelfhstLight: string
     case Blender = 'selfhst-blender-light';
     case Blinko = 'selfhst-blinko-light';
     case Bludit = 'selfhst-bludit-light';
+    case BluecatNetworks = 'selfhst-bluecat-networks-light';
     case Bluesky = 'selfhst-bluesky-light';
     case Bluetooth = 'selfhst-bluetooth-light';
     case BoltDiy = 'selfhst-bolt-diy-light';
@@ -1166,6 +1169,7 @@ enum SelfhstLight: string
     case Lunalytics = 'selfhst-lunalytics-light';
     case Lunar = 'selfhst-lunar-light';
     case Lunasea = 'selfhst-lunasea-light';
+    case Lychee = 'selfhst-lychee-light';
     case Lyft = 'selfhst-lyft-light';
     case LyrionMusicServer = 'selfhst-lyrion-music-server-light';
     case MTBank = 'selfhst-m-t-bank-light';
@@ -1353,6 +1357,7 @@ enum SelfhstLight: string
     case MusicbrainzPicard = 'selfhst-musicbrainz-picard-light';
     case Musivault = 'selfhst-musivault-light';
     case Mxroute = 'selfhst-mxroute-light';
+    case Myanonamouse = 'selfhst-myanonamouse-light';
     case Mydrive = 'selfhst-mydrive-light';
     case Myheats = 'selfhst-myheats-light';
     case Myip = 'selfhst-myip-light';
@@ -1424,6 +1429,7 @@ enum SelfhstLight: string
     case Nextexplorer = 'selfhst-nextexplorer-light';
     case Nextpvr = 'selfhst-nextpvr-light';
     case Nezha = 'selfhst-nezha-light';
+    case Nference = 'selfhst-nference-light';
     case Nforwardauth = 'selfhst-nforwardauth-light';
     case Nginx = 'selfhst-nginx-light';
     case NginxProxyManager = 'selfhst-nginx-proxy-manager-light';
