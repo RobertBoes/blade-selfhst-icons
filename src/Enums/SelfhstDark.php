@@ -6,6 +6,7 @@ namespace BladeUI\SelfhstIcons\Enums;
 
 enum SelfhstDark: string
 {
+    case _1337x = 'selfhst-1337x-dark';
     case _1panel = 'selfhst-1panel-dark';
     case _1password = 'selfhst-1password-dark';
     case _2fauth = 'selfhst-2fauth-dark';
@@ -56,6 +57,7 @@ enum SelfhstDark: string
     case AlaskaAirlines = 'selfhst-alaska-airlines-dark';
     case AlbyHub = 'selfhst-alby-hub-dark';
     case Alexandrie = 'selfhst-alexandrie-dark';
+    case Algosec = 'selfhst-algosec-dark';
     case Aliasvault = 'selfhst-aliasvault-dark';
     case Alibaba = 'selfhst-alibaba-dark';
     case Aliexpress = 'selfhst-aliexpress-dark';
@@ -223,6 +225,7 @@ enum SelfhstDark: string
     case Blender = 'selfhst-blender-dark';
     case Blinko = 'selfhst-blinko-dark';
     case Bludit = 'selfhst-bludit-dark';
+    case BluecatNetworks = 'selfhst-bluecat-networks-dark';
     case Bluesky = 'selfhst-bluesky-dark';
     case Bluetooth = 'selfhst-bluetooth-dark';
     case BoltDiy = 'selfhst-bolt-diy-dark';
@@ -1165,6 +1168,7 @@ enum SelfhstDark: string
     case Lunalytics = 'selfhst-lunalytics-dark';
     case Lunar = 'selfhst-lunar-dark';
     case Lunasea = 'selfhst-lunasea-dark';
+    case Lychee = 'selfhst-lychee-dark';
     case Lyft = 'selfhst-lyft-dark';
     case LyrionMusicServer = 'selfhst-lyrion-music-server-dark';
     case MTBank = 'selfhst-m-t-bank-dark';
@@ -1352,6 +1356,7 @@ enum SelfhstDark: string
     case MusicbrainzPicard = 'selfhst-musicbrainz-picard-dark';
     case Musivault = 'selfhst-musivault-dark';
     case Mxroute = 'selfhst-mxroute-dark';
+    case Myanonamouse = 'selfhst-myanonamouse-dark';
     case Mydrive = 'selfhst-mydrive-dark';
     case Myheats = 'selfhst-myheats-dark';
     case Myip = 'selfhst-myip-dark';
@@ -1423,6 +1428,7 @@ enum SelfhstDark: string
     case Nextexplorer = 'selfhst-nextexplorer-dark';
     case Nextpvr = 'selfhst-nextpvr-dark';
     case Nezha = 'selfhst-nezha-dark';
+    case Nference = 'selfhst-nference-dark';
     case Nforwardauth = 'selfhst-nforwardauth-dark';
     case Nginx = 'selfhst-nginx-dark';
     case NginxProxyManager = 'selfhst-nginx-proxy-manager-dark';
