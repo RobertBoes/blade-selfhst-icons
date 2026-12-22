@@ -2,7 +2,7 @@
 
 # Sync SVG icons from the selfhst/icons repository
 # Usage: ./bin/sync.sh [version]
-#   version: optional git tag/branch to checkout (default: latest tag)
+#   version: optional git tag/branch to checkout (default: latest commit on the default branch)
 
 set -euo pipefail
 
