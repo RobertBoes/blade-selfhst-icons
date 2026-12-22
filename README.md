@@ -27,7 +27,7 @@ composer require robertboes/blade-selfhst-icons
 
 ## Updating
 
-Please refer to [`the upgrade guide`](UPGRADE.md) when updating the library.
+Please refer to the [changelog](CHANGELOG.md) when updating the library. Icons can be renamed or removed when that happens upstream, which also changes the enum cases.
 
 ## Blade Icons
 
@@ -68,6 +68,26 @@ Icons are available in three variants: default, light, and dark:
 <x-selfhst-1panel-light/>
 <x-selfhst-1panel-dark/>
 ```
+
+### Enums
+
+Every icon is also available as an enum case, which gives you autocompletion in PHP. There is one enum per variant: `Selfhst`, `SelfhstLight` and `SelfhstDark`. Names starting with a digit are prefixed with an underscore:
+
+```php
+use BladeUI\SelfhstIcons\Enums\Selfhst;
+use BladeUI\SelfhstIcons\Enums\SelfhstDark;
+
+svg(Selfhst::_1panel->value, 'w-6 h-6');
+svg(SelfhstDark::_1panel->value);
+```
+
+Or in a Blade view, using the `Icon` component from Blade Icons:
+
+```blade
+<x-icon :name="\BladeUI\SelfhstIcons\Enums\Selfhst::_1panel->value" class="w-6 h-6"/>
+```
+
+The enum values use the default `selfhst` prefix, so they won't work if you change the prefix in the config file.
 
 ### Raw SVG Icons
 
