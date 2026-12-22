@@ -37,11 +37,5 @@ jobs:
           composer require "illuminate/contracts=^${{ matrix.laravel }}" --prefer-dist --no-interaction --no-update
           composer update --prefer-dist --no-interaction --no-progress
 
-      - name: Sync icons
-        run: bash bin/sync.sh
-
-      - name: Generate icons
-        run: vendor/bin/blade-icons-generate
-
       - name: Execute tests
         run: vendor/bin/phpunit
