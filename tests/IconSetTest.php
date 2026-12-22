@@ -19,7 +19,15 @@ class IconSetTest extends TestCase
 {
     private const SVG_DIRECTORY = __DIR__ . '/../resources/svg';
 
-    private const UNSAFE_ELEMENTS = ['script', 'foreignobject', 'iframe', 'object', 'embed', 'handler', 'listener'];
+    private const ALLOWED_ELEMENTS = [
+        'svg', 'g', 'defs', 'use', 'symbol', 'title', 'desc', 'style', 'a', 'switch', 'view',
+        'path', 'rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon', 'text', 'tspan', 'textPath', 'image',
+        'linearGradient', 'radialGradient', 'stop', 'pattern', 'clipPath', 'mask', 'marker', 'filter',
+        'feBlend', 'feColorMatrix', 'feComponentTransfer', 'feComposite', 'feConvolveMatrix', 'feDiffuseLighting',
+        'feDisplacementMap', 'feDistantLight', 'feDropShadow', 'feFlood', 'feFuncA', 'feFuncB', 'feFuncG', 'feFuncR',
+        'feGaussianBlur', 'feMerge', 'feMergeNode', 'feMorphology', 'feOffset', 'fePointLight', 'feSpecularLighting',
+        'feSpotLight', 'feTile', 'feTurbulence',
+    ];
 
     #[Test]
     public function the_enums_match_the_icons_exactly()
@@ -60,7 +68,15 @@ class IconSetTest extends TestCase
         $this->assertSame(['external reference in href'], $this->problemsIn($svg('<a href="javascript:1"/>')));
         $this->assertSame(['external reference in href'], $this->problemsIn($svg('<use href="https://example.com/a.svg#b"/>')));
         $this->assertSame(['external reference in style'], $this->problemsIn($svg('<path style="fill:url(//example.com/a)"/>')));
-        $this->assertSame(['external reference in <style>'], $this->problemsIn($svg('<style>@import "//example.com/a.css";</style>')));
+        $this->assertSame(['external reference in <style>'], $this->problemsIn($svg('<style>a{fill:u\72l(//example.com/a)}</style>')));
+        $this->assertContains('external reference in <style>', $this->problemsIn($svg('<style>@import "//example.com/a.css";</style>')));
+        $this->assertSame(['contains <set>'], $this->problemsIn($svg('<set attributeName="href" to="javascript:1"/>')));
+        $this->assertSame(['contains <img>'], $this->problemsIn($svg('<img srcset="https://example.com/a.png"/>')));
+        $this->assertSame(['contains a comment or processing instruction'], $this->problemsIn($svg('<!--><img src=x onerror=alert(1)> -->')));
+
+        foreach (['{{ 1 }}', '{!! 1 !!}', '@php(1)', '<?php echo 1; ?>'] as $template) {
+            $this->assertContains('contains Blade or PHP syntax', $this->problemsIn($svg("<title>{$template}</title>")), $template);
+        }
     }
 
     /** @return list<string> */
@@ -83,12 +99,23 @@ class IconSetTest extends TestCase
         }
 
         $problems = $document->doctype ? ['contains a doctype'] : [];
+        $xpath = new DOMXPath($document);
 
-        foreach ((new DOMXPath($document))->query('//* | //@*') as $node) {
+        // Blade Icons components return the SVG as a template string, so Blade and PHP syntax in it is executed.
+        if (preg_match('/\{\{|\{!!|<\?(?!xml\s)|<\/?x[-:]|@\w/i', $contents)) {
+            $problems[] = 'contains Blade or PHP syntax';
+        }
+
+        // HTML parsers end these earlier than XML parsers, which can expose hidden markup.
+        if ($xpath->query('//comment() | //processing-instruction()')->length > 0) {
+            $problems[] = 'contains a comment or processing instruction';
+        }
+
+        foreach ($xpath->query('//* | //@*') as $node) {
             $name = strtolower($node->localName);
             $isElement = $node->nodeType === XML_ELEMENT_NODE;
 
-            if ($isElement && in_array($name, self::UNSAFE_ELEMENTS, true)) {
+            if ($isElement && ! in_array($node->nodeName, self::ALLOWED_ELEMENTS, true)) {
                 $problems[] = "contains <{$node->nodeName}>";
             }
 
@@ -112,11 +139,11 @@ class IconSetTest extends TestCase
     {
         return in_array($attribute, ['href', 'src'], true)
             && ! str_starts_with($value, '#')
-            && ! preg_match('#^data:image/(png|jpeg|gif|webp);#', $value);
+            && ! preg_match('#^data:image/(png|jpe?g|gif|webp);#', $value);
     }
 
     private function cssIsExternal(string $css): bool
     {
-        return preg_match('/@import|url\(\s*["\']?\s*(?!["\'\s#])/i', $css) === 1;
+        return preg_match('/\\\\|@import|image-set\(|url\(\s*["\']?\s*(?!["\'\s#])/i', $css) === 1;
     }
 }
