@@ -74,6 +74,8 @@ class IconSetTest extends TestCase
         $this->assertSame(['contains <img>'], $this->problemsIn($svg('<img srcset="https://example.com/a.png"/>')));
         $this->assertSame(['contains a comment or processing instruction'], $this->problemsIn($svg('<!--><img src=x onerror=alert(1)> -->')));
 
+        $this->assertSame(['contains CDATA'], $this->problemsIn($svg('<title><a><![CDATA[><img src="x" onerror="alert(1)">]]></a></title>')));
+
         foreach (['{{ 1 }}', '{!! 1 !!}', '@php(1)', '<?php echo 1; ?>'] as $template) {
             $this->assertContains('contains Blade or PHP syntax', $this->problemsIn($svg("<title>{$template}</title>")), $template);
         }
@@ -106,7 +108,11 @@ class IconSetTest extends TestCase
             $problems[] = 'contains Blade or PHP syntax';
         }
 
-        // HTML parsers end these earlier than XML parsers, which can expose hidden markup.
+        // HTML parsers read these differently from XML parsers, which can expose hidden markup.
+        if (str_contains($contents, '<![CDATA[')) {
+            $problems[] = 'contains CDATA';
+        }
+
         if ($xpath->query('//comment() | //processing-instruction()')->length > 0) {
             $problems[] = 'contains a comment or processing instruction';
         }
