@@ -116,6 +116,7 @@ enum SelfhstLight: string
     case Apostrophecms = 'selfhst-apostrophecms-light';
     case AppStore = 'selfhst-app-store-light';
     case Apple = 'selfhst-apple-light';
+    case AppleCarplay = 'selfhst-apple-carplay-light';
     case AppleHomekit = 'selfhst-apple-homekit-light';
     case AppleMusic = 'selfhst-apple-music-light';
     case ApplePodcasts = 'selfhst-apple-podcasts-light';
@@ -154,6 +155,7 @@ enum SelfhstLight: string
     case AtomicCrm = 'selfhst-atomic-crm-light';
     case Atria = 'selfhst-atria-light';
     case AtticAssets = 'selfhst-attic-assets-light';
+    case Attricat = 'selfhst-attricat-light';
     case Atuin = 'selfhst-atuin-light';
     case Audacity = 'selfhst-audacity-light';
     case Audible = 'selfhst-audible-light';
@@ -519,6 +521,7 @@ enum SelfhstLight: string
     case Dumbterm = 'selfhst-dumbterm-light';
     case Dumbwhois = 'selfhst-dumbwhois-light';
     case Duolingo = 'selfhst-duolingo-light';
+    case DuplicacyExporter = 'selfhst-duplicacy-exporter-light';
     case Duplicati = 'selfhst-duplicati-light';
     case Dynacat = 'selfhst-dynacat-light';
     case DynamodbDashboard = 'selfhst-dynamodb-dashboard-light';
@@ -690,6 +693,7 @@ enum SelfhstLight: string
     case Freedombox = 'selfhst-freedombox-light';
     case Freefinance = 'selfhst-freefinance-light';
     case Freeipa = 'selfhst-freeipa-light';
+    case Freellmapi = 'selfhst-freellmapi-light';
     case Freepbx = 'selfhst-freepbx-light';
     case Freeradius = 'selfhst-freeradius-light';
     case Freeresend = 'selfhst-freeresend-light';
@@ -715,6 +719,7 @@ enum SelfhstLight: string
     case Gatus = 'selfhst-gatus-light';
     case Gdms = 'selfhst-gdms-light';
     case Geeftlist = 'selfhst-geeftlist-light';
+    case Geometrikks = 'selfhst-geometrikks-light';
     case Geopulse = 'selfhst-geopulse-light';
     case Gerbera = 'selfhst-gerbera-light';
     case Getcomics = 'selfhst-getcomics-light';
@@ -808,6 +813,7 @@ enum SelfhstLight: string
     case Gryt = 'selfhst-gryt-light';
     case GuardianPlex = 'selfhst-guardian-plex-light';
     case Gunkly = 'selfhst-gunkly-light';
+    case Haben = 'selfhst-haben-light';
     case HabitatSocial = 'selfhst-habitat-social-light';
     case Habitica = 'selfhst-habitica-light';
     case HackerNews = 'selfhst-hacker-news-light';
@@ -902,6 +908,7 @@ enum SelfhstLight: string
     case Icinga = 'selfhst-icinga-light';
     case Icloud = 'selfhst-icloud-light';
     case Ideon = 'selfhst-ideon-light';
+    case Idno = 'selfhst-idno-light';
     case Ign = 'selfhst-ign-light';
     case Ignidash = 'selfhst-ignidash-light';
     case Iheartradio = 'selfhst-iheartradio-light';
@@ -946,9 +953,11 @@ enum SelfhstLight: string
     case Ironcalc = 'selfhst-ironcalc-light';
     case Ironmount = 'selfhst-ironmount-light';
     case Irs = 'selfhst-irs-light';
+    case Issued = 'selfhst-issued-light';
     case ItGlue = 'selfhst-it-glue-light';
     case ItTools = 'selfhst-it-tools-light';
     case ItsmNg = 'selfhst-itsm-ng-light';
+    case Itunes = 'selfhst-itunes-light';
     case Iventoy = 'selfhst-iventoy-light';
     case Jackett = 'selfhst-jackett-light';
     case Jamf = 'selfhst-jamf-light';
@@ -978,6 +987,7 @@ enum SelfhstLight: string
     case Jinear = 'selfhst-jinear-light';
     case Jira = 'selfhst-jira-light';
     case JitsiMeet = 'selfhst-jitsi-meet-light';
+    case Jobrat = 'selfhst-jobrat-light';
     case Joomla = 'selfhst-joomla-light';
     case Joplin = 'selfhst-joplin-light';
     case Jotty = 'selfhst-jotty-light';
@@ -1154,6 +1164,7 @@ enum SelfhstLight: string
     case Loglibrarian = 'selfhst-loglibrarian-light';
     case Loglynx = 'selfhst-loglynx-light';
     case Logseq = 'selfhst-logseq-light';
+    case Logshed = 'selfhst-logshed-light';
     case Logtide = 'selfhst-logtide-light';
     case Logto = 'selfhst-logto-light';
     case Logwell = 'selfhst-logwell-light';
@@ -1214,6 +1225,7 @@ enum SelfhstLight: string
     case Matter = 'selfhst-matter-light';
     case Matterbridge = 'selfhst-matterbridge-light';
     case Mattermost = 'selfhst-mattermost-light';
+    case Mausbot = 'selfhst-mausbot-light';
     case Mautic = 'selfhst-mautic-light';
     case Max = 'selfhst-max-light';
     case Maxun = 'selfhst-maxun-light';
@@ -1231,6 +1243,7 @@ enum SelfhstLight: string
     case Medinv = 'selfhst-medinv-light';
     case Mediux = 'selfhst-mediux-light';
     case Medusa = 'selfhst-medusa-light';
+    case Meduzavpn = 'selfhst-meduzavpn-light';
     case Meelo = 'selfhst-meelo-light';
     case Meetable = 'selfhst-meetable-light';
     case Mega = 'selfhst-mega-light';
@@ -1786,6 +1799,7 @@ enum SelfhstLight: string
     case Pricebuddy = 'selfhst-pricebuddy-light';
     case Priceghost = 'selfhst-priceghost-light';
     case Printables = 'selfhst-printables-light';
+    case Printbench = 'selfhst-printbench-light';
     case Privadovpn = 'selfhst-privadovpn-light';
     case PrivateCaptcha = 'selfhst-private-captcha-light';
     case PrivateInternetAccess = 'selfhst-private-internet-access-light';
@@ -1985,6 +1999,7 @@ enum SelfhstLight: string
     case Sabnzbd = 'selfhst-sabnzbd-light';
     case Safari = 'selfhst-safari-light';
     case Safebox = 'selfhst-safebox-light';
+    case Safebucket = 'selfhst-safebucket-light';
     case Safeline = 'selfhst-safeline-light';
     case Salesforce = 'selfhst-salesforce-light';
     case Salt = 'selfhst-salt-light';
@@ -2128,6 +2143,7 @@ enum SelfhstLight: string
     case Spotify = 'selfhst-spotify-light';
     case Spotizerr = 'selfhst-spotizerr-light';
     case Sshwifty = 'selfhst-sshwifty-light';
+    case Staaash = 'selfhst-staaash-light';
     case Stackspin = 'selfhst-stackspin-light';
     case Stalwart = 'selfhst-stalwart-light';
     case StandardNotes = 'selfhst-standard-notes-light';
@@ -2229,6 +2245,7 @@ enum SelfhstLight: string
     case TheVerge = 'selfhst-the-verge-light';
     case TheWeatherChannel = 'selfhst-the-weather-channel-light';
     case Thingiverse = 'selfhst-thingiverse-light';
+    case Thingport = 'selfhst-thingport-light';
     case Thingsboard = 'selfhst-thingsboard-light';
     case Thread = 'selfhst-thread-light';
     case Threadfin = 'selfhst-threadfin-light';
@@ -2538,6 +2555,7 @@ enum SelfhstLight: string
     case Zensical = 'selfhst-zensical-light';
     case Zerobyte = 'selfhst-zerobyte-light';
     case Zerotier = 'selfhst-zerotier-light';
+    case ZfsRent = 'selfhst-zfs-rent-light';
     case Zigbee = 'selfhst-zigbee-light';
     case Zigbee2mqtt = 'selfhst-zigbee2mqtt-light';
     case Ziit = 'selfhst-ziit-light';
