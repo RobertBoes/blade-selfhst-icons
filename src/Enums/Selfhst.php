@@ -118,6 +118,7 @@ enum Selfhst: string
     case AppStore = 'selfhst-app-store';
     case Appflowy = 'selfhst-appflowy';
     case Apple = 'selfhst-apple';
+    case AppleCarplay = 'selfhst-apple-carplay';
     case AppleHomekit = 'selfhst-apple-homekit';
     case AppleMusic = 'selfhst-apple-music';
     case ApplePodcasts = 'selfhst-apple-podcasts';
@@ -157,6 +158,7 @@ enum Selfhst: string
     case AtomicCrm = 'selfhst-atomic-crm';
     case Atria = 'selfhst-atria';
     case AtticAssets = 'selfhst-attic-assets';
+    case Attricat = 'selfhst-attricat';
     case Atuin = 'selfhst-atuin';
     case Audacity = 'selfhst-audacity';
     case Audible = 'selfhst-audible';
@@ -550,6 +552,7 @@ enum Selfhst: string
     case Dumbterm = 'selfhst-dumbterm';
     case Dumbwhois = 'selfhst-dumbwhois';
     case Duolingo = 'selfhst-duolingo';
+    case DuplicacyExporter = 'selfhst-duplicacy-exporter';
     case Duplicati = 'selfhst-duplicati';
     case Dynacat = 'selfhst-dynacat';
     case DynamodbDashboard = 'selfhst-dynamodb-dashboard';
@@ -727,6 +730,7 @@ enum Selfhst: string
     case Freedombox = 'selfhst-freedombox';
     case Freefinance = 'selfhst-freefinance';
     case Freeipa = 'selfhst-freeipa';
+    case Freellmapi = 'selfhst-freellmapi';
     case Freepbx = 'selfhst-freepbx';
     case Freeradius = 'selfhst-freeradius';
     case Freeresend = 'selfhst-freeresend';
@@ -754,6 +758,7 @@ enum Selfhst: string
     case Gdms = 'selfhst-gdms';
     case Geeftlist = 'selfhst-geeftlist';
     case Gentoo = 'selfhst-gentoo';
+    case Geometrikks = 'selfhst-geometrikks';
     case Geopulse = 'selfhst-geopulse';
     case Gerbera = 'selfhst-gerbera';
     case Getcomics = 'selfhst-getcomics';
@@ -850,6 +855,7 @@ enum Selfhst: string
     case Gryt = 'selfhst-gryt';
     case GuardianPlex = 'selfhst-guardian-plex';
     case Gunkly = 'selfhst-gunkly';
+    case Haben = 'selfhst-haben';
     case HabitatSocial = 'selfhst-habitat-social';
     case Habitica = 'selfhst-habitica';
     case HackerNews = 'selfhst-hacker-news';
@@ -946,6 +952,7 @@ enum Selfhst: string
     case Icinga = 'selfhst-icinga';
     case Icloud = 'selfhst-icloud';
     case Ideon = 'selfhst-ideon';
+    case Idno = 'selfhst-idno';
     case Ign = 'selfhst-ign';
     case Ignidash = 'selfhst-ignidash';
     case Iheartradio = 'selfhst-iheartradio';
@@ -990,9 +997,11 @@ enum Selfhst: string
     case Ironcalc = 'selfhst-ironcalc';
     case Ironmount = 'selfhst-ironmount';
     case Irs = 'selfhst-irs';
+    case Issued = 'selfhst-issued';
     case ItGlue = 'selfhst-it-glue';
     case ItTools = 'selfhst-it-tools';
     case ItsmNg = 'selfhst-itsm-ng';
+    case Itunes = 'selfhst-itunes';
     case Iventoy = 'selfhst-iventoy';
     case Jackett = 'selfhst-jackett';
     case Jamf = 'selfhst-jamf';
@@ -1023,6 +1032,7 @@ enum Selfhst: string
     case Jinear = 'selfhst-jinear';
     case Jira = 'selfhst-jira';
     case JitsiMeet = 'selfhst-jitsi-meet';
+    case Jobrat = 'selfhst-jobrat';
     case Joomla = 'selfhst-joomla';
     case Joplin = 'selfhst-joplin';
     case Jotty = 'selfhst-jotty';
@@ -1207,6 +1217,7 @@ enum Selfhst: string
     case Loglibrarian = 'selfhst-loglibrarian';
     case Loglynx = 'selfhst-loglynx';
     case Logseq = 'selfhst-logseq';
+    case Logshed = 'selfhst-logshed';
     case Logtide = 'selfhst-logtide';
     case Logto = 'selfhst-logto';
     case Logwell = 'selfhst-logwell';
@@ -1270,6 +1281,7 @@ enum Selfhst: string
     case Matter = 'selfhst-matter';
     case Matterbridge = 'selfhst-matterbridge';
     case Mattermost = 'selfhst-mattermost';
+    case Mausbot = 'selfhst-mausbot';
     case Mautic = 'selfhst-mautic';
     case Max = 'selfhst-max';
     case Maxun = 'selfhst-maxun';
@@ -1288,6 +1300,7 @@ enum Selfhst: string
     case Medinv = 'selfhst-medinv';
     case Mediux = 'selfhst-mediux';
     case Medusa = 'selfhst-medusa';
+    case Meduzavpn = 'selfhst-meduzavpn';
     case Meelo = 'selfhst-meelo';
     case Meetable = 'selfhst-meetable';
     case Mega = 'selfhst-mega';
@@ -1862,6 +1875,7 @@ enum Selfhst: string
     case Pricebuddy = 'selfhst-pricebuddy';
     case Priceghost = 'selfhst-priceghost';
     case Printables = 'selfhst-printables';
+    case Printbench = 'selfhst-printbench';
     case Privadovpn = 'selfhst-privadovpn';
     case PrivateCaptcha = 'selfhst-private-captcha';
     case PrivateInternetAccess = 'selfhst-private-internet-access';
@@ -2070,6 +2084,7 @@ enum Selfhst: string
     case Sabnzbd = 'selfhst-sabnzbd';
     case Safari = 'selfhst-safari';
     case Safebox = 'selfhst-safebox';
+    case Safebucket = 'selfhst-safebucket';
     case Safeline = 'selfhst-safeline';
     case Salesforce = 'selfhst-salesforce';
     case Salt = 'selfhst-salt';
@@ -2225,6 +2240,7 @@ enum Selfhst: string
     case Spotizerr = 'selfhst-spotizerr';
     case Squoosh = 'selfhst-squoosh';
     case Sshwifty = 'selfhst-sshwifty';
+    case Staaash = 'selfhst-staaash';
     case Stackspin = 'selfhst-stackspin';
     case Stalwart = 'selfhst-stalwart';
     case StandardNotes = 'selfhst-standard-notes';
@@ -2327,6 +2343,7 @@ enum Selfhst: string
     case TheVerge = 'selfhst-the-verge';
     case TheWeatherChannel = 'selfhst-the-weather-channel';
     case Thingiverse = 'selfhst-thingiverse';
+    case Thingport = 'selfhst-thingport';
     case Thingsboard = 'selfhst-thingsboard';
     case Thread = 'selfhst-thread';
     case Threadfin = 'selfhst-threadfin';
@@ -2649,6 +2666,7 @@ enum Selfhst: string
     case Zensical = 'selfhst-zensical';
     case Zerobyte = 'selfhst-zerobyte';
     case Zerotier = 'selfhst-zerotier';
+    case ZfsRent = 'selfhst-zfs-rent';
     case Zigbee = 'selfhst-zigbee';
     case Zigbee2mqtt = 'selfhst-zigbee2mqtt';
     case Ziit = 'selfhst-ziit';

@@ -116,6 +116,7 @@ enum SelfhstDark: string
     case Apostrophecms = 'selfhst-apostrophecms-dark';
     case AppStore = 'selfhst-app-store-dark';
     case Apple = 'selfhst-apple-dark';
+    case AppleCarplay = 'selfhst-apple-carplay-dark';
     case AppleHomekit = 'selfhst-apple-homekit-dark';
     case AppleMusic = 'selfhst-apple-music-dark';
     case ApplePodcasts = 'selfhst-apple-podcasts-dark';
@@ -154,6 +155,7 @@ enum SelfhstDark: string
     case AtomicCrm = 'selfhst-atomic-crm-dark';
     case Atria = 'selfhst-atria-dark';
     case AtticAssets = 'selfhst-attic-assets-dark';
+    case Attricat = 'selfhst-attricat-dark';
     case Atuin = 'selfhst-atuin-dark';
     case Audacity = 'selfhst-audacity-dark';
     case Audible = 'selfhst-audible-dark';
@@ -519,6 +521,7 @@ enum SelfhstDark: string
     case Dumbterm = 'selfhst-dumbterm-dark';
     case Dumbwhois = 'selfhst-dumbwhois-dark';
     case Duolingo = 'selfhst-duolingo-dark';
+    case DuplicacyExporter = 'selfhst-duplicacy-exporter-dark';
     case Duplicati = 'selfhst-duplicati-dark';
     case Dynacat = 'selfhst-dynacat-dark';
     case DynamodbDashboard = 'selfhst-dynamodb-dashboard-dark';
@@ -690,6 +693,7 @@ enum SelfhstDark: string
     case Freedombox = 'selfhst-freedombox-dark';
     case Freefinance = 'selfhst-freefinance-dark';
     case Freeipa = 'selfhst-freeipa-dark';
+    case Freellmapi = 'selfhst-freellmapi-dark';
     case Freepbx = 'selfhst-freepbx-dark';
     case Freeradius = 'selfhst-freeradius-dark';
     case Freeresend = 'selfhst-freeresend-dark';
@@ -715,6 +719,7 @@ enum SelfhstDark: string
     case Gatus = 'selfhst-gatus-dark';
     case Gdms = 'selfhst-gdms-dark';
     case Geeftlist = 'selfhst-geeftlist-dark';
+    case Geometrikks = 'selfhst-geometrikks-dark';
     case Geopulse = 'selfhst-geopulse-dark';
     case Gerbera = 'selfhst-gerbera-dark';
     case Getcomics = 'selfhst-getcomics-dark';
@@ -808,6 +813,7 @@ enum SelfhstDark: string
     case Gryt = 'selfhst-gryt-dark';
     case GuardianPlex = 'selfhst-guardian-plex-dark';
     case Gunkly = 'selfhst-gunkly-dark';
+    case Haben = 'selfhst-haben-dark';
     case HabitatSocial = 'selfhst-habitat-social-dark';
     case Habitica = 'selfhst-habitica-dark';
     case HackerNews = 'selfhst-hacker-news-dark';
@@ -902,6 +908,7 @@ enum SelfhstDark: string
     case Icinga = 'selfhst-icinga-dark';
     case Icloud = 'selfhst-icloud-dark';
     case Ideon = 'selfhst-ideon-dark';
+    case Idno = 'selfhst-idno-dark';
     case Ign = 'selfhst-ign-dark';
     case Ignidash = 'selfhst-ignidash-dark';
     case Iheartradio = 'selfhst-iheartradio-dark';
@@ -946,9 +953,11 @@ enum SelfhstDark: string
     case Ironcalc = 'selfhst-ironcalc-dark';
     case Ironmount = 'selfhst-ironmount-dark';
     case Irs = 'selfhst-irs-dark';
+    case Issued = 'selfhst-issued-dark';
     case ItGlue = 'selfhst-it-glue-dark';
     case ItTools = 'selfhst-it-tools-dark';
     case ItsmNg = 'selfhst-itsm-ng-dark';
+    case Itunes = 'selfhst-itunes-dark';
     case Iventoy = 'selfhst-iventoy-dark';
     case Jackett = 'selfhst-jackett-dark';
     case Jamf = 'selfhst-jamf-dark';
@@ -978,6 +987,7 @@ enum SelfhstDark: string
     case Jinear = 'selfhst-jinear-dark';
     case Jira = 'selfhst-jira-dark';
     case JitsiMeet = 'selfhst-jitsi-meet-dark';
+    case Jobrat = 'selfhst-jobrat-dark';
     case Joomla = 'selfhst-joomla-dark';
     case Joplin = 'selfhst-joplin-dark';
     case Jotty = 'selfhst-jotty-dark';
@@ -1153,6 +1163,7 @@ enum SelfhstDark: string
     case Loglibrarian = 'selfhst-loglibrarian-dark';
     case Loglynx = 'selfhst-loglynx-dark';
     case Logseq = 'selfhst-logseq-dark';
+    case Logshed = 'selfhst-logshed-dark';
     case Logtide = 'selfhst-logtide-dark';
     case Logto = 'selfhst-logto-dark';
     case Logwell = 'selfhst-logwell-dark';
@@ -1213,6 +1224,7 @@ enum SelfhstDark: string
     case Matter = 'selfhst-matter-dark';
     case Matterbridge = 'selfhst-matterbridge-dark';
     case Mattermost = 'selfhst-mattermost-dark';
+    case Mausbot = 'selfhst-mausbot-dark';
     case Mautic = 'selfhst-mautic-dark';
     case Max = 'selfhst-max-dark';
     case Maxun = 'selfhst-maxun-dark';
@@ -1230,6 +1242,7 @@ enum SelfhstDark: string
     case Medinv = 'selfhst-medinv-dark';
     case Mediux = 'selfhst-mediux-dark';
     case Medusa = 'selfhst-medusa-dark';
+    case Meduzavpn = 'selfhst-meduzavpn-dark';
     case Meelo = 'selfhst-meelo-dark';
     case Meetable = 'selfhst-meetable-dark';
     case Mega = 'selfhst-mega-dark';
@@ -1785,6 +1798,7 @@ enum SelfhstDark: string
     case Pricebuddy = 'selfhst-pricebuddy-dark';
     case Priceghost = 'selfhst-priceghost-dark';
     case Printables = 'selfhst-printables-dark';
+    case Printbench = 'selfhst-printbench-dark';
     case Privadovpn = 'selfhst-privadovpn-dark';
     case PrivateCaptcha = 'selfhst-private-captcha-dark';
     case PrivateInternetAccess = 'selfhst-private-internet-access-dark';
@@ -1981,6 +1995,7 @@ enum SelfhstDark: string
     case Sabnzbd = 'selfhst-sabnzbd-dark';
     case Safari = 'selfhst-safari-dark';
     case Safebox = 'selfhst-safebox-dark';
+    case Safebucket = 'selfhst-safebucket-dark';
     case Safeline = 'selfhst-safeline-dark';
     case Salesforce = 'selfhst-salesforce-dark';
     case Salt = 'selfhst-salt-dark';
@@ -2121,6 +2136,7 @@ enum SelfhstDark: string
     case Spotify = 'selfhst-spotify-dark';
     case Spotizerr = 'selfhst-spotizerr-dark';
     case Sshwifty = 'selfhst-sshwifty-dark';
+    case Staaash = 'selfhst-staaash-dark';
     case Stackspin = 'selfhst-stackspin-dark';
     case Stalwart = 'selfhst-stalwart-dark';
     case StandardNotes = 'selfhst-standard-notes-dark';
@@ -2222,6 +2238,7 @@ enum SelfhstDark: string
     case TheVerge = 'selfhst-the-verge-dark';
     case TheWeatherChannel = 'selfhst-the-weather-channel-dark';
     case Thingiverse = 'selfhst-thingiverse-dark';
+    case Thingport = 'selfhst-thingport-dark';
     case Thingsboard = 'selfhst-thingsboard-dark';
     case Thread = 'selfhst-thread-dark';
     case Threadfin = 'selfhst-threadfin-dark';
@@ -2531,6 +2548,7 @@ enum SelfhstDark: string
     case Zensical = 'selfhst-zensical-dark';
     case Zerobyte = 'selfhst-zerobyte-dark';
     case Zerotier = 'selfhst-zerotier-dark';
+    case ZfsRent = 'selfhst-zfs-rent-dark';
     case Zigbee = 'selfhst-zigbee-dark';
     case Zigbee2mqtt = 'selfhst-zigbee2mqtt-dark';
     case Ziit = 'selfhst-ziit-dark';
